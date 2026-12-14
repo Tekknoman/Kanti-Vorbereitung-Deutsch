@@ -1,0 +1,6235 @@
+[
+  {
+    "id": "01-01",
+    "topic": "Vier Fälle",
+    "source": "4 Fälle Kanti 21 - 26.docx",
+    "page": 1,
+    "image": "bilder/01-01.png",
+    "sub": "Fälle bestimmen",
+    "kind": "Auswahl",
+    "fields": [
+      {
+        "label": "ein Gespräch",
+        "answers": [
+          "Akkusativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "grösseren Jungen",
+        "answers": [
+          "Dativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "Gesichtern",
+        "answers": [
+          "Dativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "Stoppeln",
+        "answers": [
+          "Nominativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "seine im Kampf erworbenen Orden",
+        "answers": [
+          "Akkusativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "des Vierzehnjährigen",
+        "answers": [
+          "Genitiv"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "ihn (beachtete)",
+        "answers": [
+          "Akkusativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "Achtung",
+        "answers": [
+          "Dativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "seiner Hand",
+        "answers": [
+          "Dativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "die Schüler",
+        "answers": [
+          "Akkusativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "einer",
+        "answers": [
+          "Nominativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "er",
+        "answers": [
+          "Nominativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "ihn (sah)",
+        "answers": [
+          "Akkusativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "01-02",
+    "topic": "Vier Fälle",
+    "source": "4 Fälle Kanti 21 - 26.docx",
+    "page": 2,
+    "image": "bilder/01-02.png",
+    "sub": "Fälle bestimmen",
+    "kind": "Auswahl",
+    "fields": [
+      {
+        "label": "1",
+        "answers": [
+          "Genitiv"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "2",
+        "answers": [
+          "Dativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "3",
+        "answers": [
+          "Nominativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "4",
+        "answers": [
+          "Dativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "5",
+        "answers": [
+          "Dativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "6",
+        "answers": [
+          "Akkusativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "7",
+        "answers": [
+          "Nominativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "8",
+        "answers": [
+          "Akkusativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "9",
+        "answers": [
+          "Akkusativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "10",
+        "answers": [
+          "Dativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "01-03",
+    "topic": "Vier Fälle",
+    "source": "4 Fälle Kanti 21 - 26.docx",
+    "page": 3,
+    "image": "bilder/01-03.png",
+    "sub": "Fälle bestimmen",
+    "kind": "Auswahl",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "Akkusativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "Genitiv"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "Dativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "Nominativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "Akkusativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "Dativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "g",
+        "answers": [
+          "Genitiv"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "h",
+        "answers": [
+          "Nominativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "01-04",
+    "topic": "Vier Fälle",
+    "source": "4 Fälle Kanti 21 - 26.docx",
+    "page": 4,
+    "image": "bilder/01-04.png",
+    "sub": "Fälle bestimmen",
+    "kind": "Auswahl",
+    "fields": [
+      {
+        "label": "1",
+        "answers": [
+          "Akkusativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "2",
+        "answers": [
+          "Nominativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "3",
+        "answers": [
+          "Akkusativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "4",
+        "answers": [
+          "Genitiv"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "5",
+        "answers": [
+          "Akkusativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "6",
+        "answers": [
+          "Dativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "7",
+        "answers": [
+          "Akkusativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "8",
+        "answers": [
+          "Dativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "01-05",
+    "topic": "Vier Fälle",
+    "source": "4 Fälle Kanti 21 - 26.docx",
+    "page": 5,
+    "image": "bilder/01-05.png",
+    "sub": "Fälle bestimmen",
+    "kind": "Auswahl",
+    "fields": [
+      {
+        "label": "1",
+        "answers": [
+          "Genitiv"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "2",
+        "answers": [
+          "Nominativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "3",
+        "answers": [
+          "Dativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "4",
+        "answers": [
+          "Akkusativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "5",
+        "answers": [
+          "Nominativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "6",
+        "answers": [
+          "Genitiv"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "7",
+        "answers": [
+          "Akkusativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "8",
+        "answers": [
+          "Nominativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "9",
+        "answers": [
+          "Akkusativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      },
+      {
+        "label": "10",
+        "answers": [
+          "Dativ"
+        ],
+        "options": [
+          "Nominativ",
+          "Genitiv",
+          "Dativ",
+          "Akkusativ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02-01",
+    "topic": "Fremdwörter und Wortschatz",
+    "source": "Fremdwörter_Wortschatz Kanti 21 - 26.docx",
+    "page": 1,
+    "image": "bilder/02-01.png",
+    "sub": "Gegenteile",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "Praxis"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "konkret"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "Offensiv"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "einfach",
+          "simpel"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "Laie"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "Optimist"
+        ]
+      },
+      {
+        "label": "g",
+        "answers": [
+          "obligatorisch",
+          "verpflichtend"
+        ]
+      },
+      {
+        "label": "h",
+        "answers": [
+          "introvertiert"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02-02",
+    "topic": "Fremdwörter und Wortschatz",
+    "source": "Fremdwörter_Wortschatz Kanti 21 - 26.docx",
+    "page": 2,
+    "image": "bilder/02-02.png",
+    "sub": "Fremdwörter erkennen",
+    "kind": "Auswahl",
+    "fields": [
+      {
+        "label": "korrupt",
+        "answers": [
+          "3"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "permanent",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "Tohuwabohu",
+        "answers": [
+          "4"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "Minorität",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "Hypothese",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "Transparenz",
+        "answers": [
+          "4"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "Pseudonym",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "eliminieren",
+        "answers": [
+          "4"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "debattieren",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "diskriminieren",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02-03",
+    "topic": "Fremdwörter und Wortschatz",
+    "source": "Fremdwörter_Wortschatz Kanti 21 - 26.docx",
+    "page": 3,
+    "image": "bilder/02-03.png",
+    "sub": "Fremdwörter erkennen",
+    "kind": "Auswahl",
+    "fields": [
+      {
+        "label": "Koma",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "Effekt",
+        "answers": [
+          "3"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "Stadium",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "Emission",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "schikanieren",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "konkretisieren",
+        "answers": [
+          "1",
+          "2"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "reflektieren",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "Symptom",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02-04",
+    "topic": "Fremdwörter und Wortschatz",
+    "source": "Fremdwörter_Wortschatz Kanti 21 - 26.docx",
+    "page": 4,
+    "image": "bilder/02-04.png",
+    "sub": "Mehrdeutige Wörter",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "Strauss"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "Bart"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "Anschlag"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "Birne"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "Anzeige"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "Mutter"
+        ]
+      },
+      {
+        "label": "g",
+        "answers": [
+          "Leiter"
+        ]
+      },
+      {
+        "label": "h",
+        "answers": [
+          "Pass"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02-05",
+    "topic": "Fremdwörter und Wortschatz",
+    "source": "Fremdwörter_Wortschatz Kanti 21 - 26.docx",
+    "page": 5,
+    "image": "bilder/02-05.png",
+    "sub": "Unpassende Wörter",
+    "kind": "Auswahl",
+    "fields": [
+      {
+        "label": "irritieren",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "durchtrieben",
+        "answers": [
+          "4"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "Parole",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "Frust",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "Aktion",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "Job",
+        "answers": [
+          "3"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02-06",
+    "topic": "Fremdwörter und Wortschatz",
+    "source": "Fremdwörter_Wortschatz Kanti 21 - 26.docx",
+    "page": 6,
+    "image": "bilder/02-06.png",
+    "sub": "Fremdwörter zuordnen",
+    "kind": "Zuordnung",
+    "fields": [
+      {
+        "label": "Prognose",
+        "answers": [
+          "f"
+        ],
+        "options": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "label": "Intention",
+        "answers": [
+          "l"
+        ],
+        "options": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "label": "Immigrant",
+        "answers": [
+          "g"
+        ],
+        "options": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "label": "Intuition",
+        "answers": [
+          "c"
+        ],
+        "options": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "label": "Diskrepanz",
+        "answers": [
+          "h"
+        ],
+        "options": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "label": "Empathie",
+        "answers": [
+          "b"
+        ],
+        "options": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "label": "Identifikation",
+        "answers": [
+          "e"
+        ],
+        "options": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "label": "Reproduktion",
+        "answers": [
+          "k"
+        ],
+        "options": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "label": "Mythos",
+        "answers": [
+          "d"
+        ],
+        "options": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "k",
+          "l"
+        ]
+      },
+      {
+        "label": "Kontroverse",
+        "answers": [
+          "a"
+        ],
+        "options": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "k",
+          "l"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02-07",
+    "topic": "Fremdwörter und Wortschatz",
+    "source": "Fremdwörter_Wortschatz Kanti 21 - 26.docx",
+    "page": 7,
+    "image": "bilder/02-07.png",
+    "sub": "Gegenteile",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "deutliche",
+          "grosse",
+          "klare"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "stumpf"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "Vorfahren",
+          "Ahnen"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "Experte",
+          "Fachmann"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "vorbildlich",
+          "lobenswert",
+          "löblich"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "trüb",
+          "milchig"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02-08",
+    "topic": "Fremdwörter und Wortschatz",
+    "source": "Fremdwörter_Wortschatz Kanti 21 - 26.docx",
+    "page": 8,
+    "image": "bilder/02-08.png",
+    "sub": "Fremdwörter erkennen",
+    "kind": "Auswahl",
+    "fields": [
+      {
+        "label": "Bedeutsamkeit",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "stark ausgeprägt",
+        "answers": [
+          "4"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "Herausforderung",
+        "answers": [
+          "3"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "Begriffserklärung",
+        "answers": [
+          "3"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "Fallbeil",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "von Einschränkungen befreien",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "empfindsam",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "ausschalten",
+        "answers": [
+          "4"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02-09",
+    "topic": "Fremdwörter und Wortschatz",
+    "source": "Fremdwörter_Wortschatz Kanti 21 - 26.docx",
+    "page": 9,
+    "image": "bilder/02-09.png",
+    "sub": "Versteckte Tiernamen",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "Reklamation"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "Marathon"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "Tanzsaal"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "Schulausflug"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "Geschnatter"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "Wechselkurs"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02-10",
+    "topic": "Fremdwörter und Wortschatz",
+    "source": "Fremdwörter_Wortschatz Kanti 21 - 26.docx",
+    "page": 10,
+    "image": "bilder/02-10.png",
+    "sub": "Gegenteile",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "frisches"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "netter",
+          "freundlicher",
+          "lieber",
+          "gutmütiger"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "mutiger",
+          "tapferer"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "ekliges",
+          "ungeniessbares",
+          "abscheuliches"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02-11",
+    "topic": "Fremdwörter und Wortschatz",
+    "source": "Fremdwörter_Wortschatz Kanti 21 - 26.docx",
+    "page": 11,
+    "image": "bilder/02-11.png",
+    "sub": "Fremdwörter erkennen",
+    "kind": "Auswahl",
+    "fields": [
+      {
+        "label": "Gedächtnisstörung",
+        "answers": [
+          "4"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "Unterhaltung",
+        "answers": [
+          "3"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "wirtschaftlich",
+        "answers": [
+          "3"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "steigern",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "schmarotzendes Lebewesen",
+        "answers": [
+          "3"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "label": "annehmen",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "03-01",
+    "topic": "Komma ",
+    "source": "Komma Kanti 21 - 26.docx",
+    "page": 1,
+    "image": "bilder/03-01.png",
+    "sub": "Kommas setzen",
+    "kind": "Zeichensetzung",
+    "fields": [
+      {
+        "label": "Notiere je ein Wort vor und nach jedem Komma und trenne die Wörter mit einem Schrägstrich. Schreibe jede Stelle auf eine eigene Zeile.",
+        "answers": [
+          "Konzentration / fordert\nSiegeln / aber\nknobeln / bis\nheraus / weil\ngeübt» / sagt\nmeint / dass\nschnell / dass\nFreunden / spielt\nspielt / macht\nwird / weiss"
+        ],
+        "review": true
+      }
+    ]
+  },
+  {
+    "id": "03-02",
+    "topic": "Komma ",
+    "source": "Komma Kanti 21 - 26.docx",
+    "page": 2,
+    "image": "bilder/03-02.png",
+    "sub": "Kommas setzen",
+    "kind": "Zeichensetzung",
+    "fields": [
+      {
+        "label": "Notiere je ein Wort vor und nach jedem Komma und trenne die Wörter mit einem Schrägstrich. Schreibe jede Stelle auf eine eigene Zeile.",
+        "answers": [
+          "überhaupt / was\nab / was\nheisst / dass\nMode / in dem\nprogrammiert / kann\nausführen / nachdem\neingesetzt / doch"
+        ],
+        "review": true
+      }
+    ]
+  },
+  {
+    "id": "03-03",
+    "topic": "Komma ",
+    "source": "Komma Kanti 21 - 26.docx",
+    "page": 3,
+    "image": "bilder/03-03.png",
+    "sub": "Kommas setzen",
+    "kind": "Zeichensetzung",
+    "fields": [
+      {
+        "label": "Notiere je ein Wort vor und nach jedem Komma und trenne die Wörter mit einem Schrägstrich. Schreibe jede Stelle auf eine eigene Zeile.",
+        "answers": [
+          "aufdecken / benennen\ndort / wo\nist / wissen\nPerson / etwa\nFussballspielers / darf\nwerden / auch\nwollen / ist\nVorverurteilung / obwohl"
+        ],
+        "review": true
+      }
+    ]
+  },
+  {
+    "id": "03-04",
+    "topic": "Komma ",
+    "source": "Komma Kanti 21 - 26.docx",
+    "page": 4,
+    "image": "bilder/03-04.png",
+    "sub": "Kommas zählen",
+    "kind": "Auswahl",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "0",
+          "1",
+          "2"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "0",
+          "1",
+          "2"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "0",
+          "1",
+          "2"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "0"
+        ],
+        "options": [
+          "0",
+          "1",
+          "2"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "0",
+          "1",
+          "2"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "0",
+          "1",
+          "2"
+        ]
+      },
+      {
+        "label": "g",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "0",
+          "1",
+          "2"
+        ]
+      },
+      {
+        "label": "h",
+        "answers": [
+          "0"
+        ],
+        "options": [
+          "0",
+          "1",
+          "2"
+        ]
+      },
+      {
+        "label": "i",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "0",
+          "1",
+          "2"
+        ]
+      },
+      {
+        "label": "j",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "0",
+          "1",
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "03-05",
+    "topic": "Komma ",
+    "source": "Komma Kanti 21 - 26.docx",
+    "page": 5,
+    "image": "bilder/03-05.png",
+    "sub": "Kommas setzen",
+    "kind": "Zeichensetzung",
+    "fields": [
+      {
+        "label": "Notiere je ein Wort vor und nach jedem Komma und trenne die Wörter mit einem Schrägstrich. Schreibe jede Stelle auf eine eigene Zeile.",
+        "answers": [
+          "Übungen / aber\nstark / er\nBarbaren / von\nTitanen / die\nwaren / galten\nhatten / musste\nBücher / die\nLand- / See-\nenthalten / Atlanten"
+        ],
+        "review": true
+      }
+    ]
+  },
+  {
+    "id": "04-01",
+    "topic": "Konjunktionen/ Präpositionen",
+    "source": "Konjunktionen Kanti 21 - 26.docx",
+    "page": 1,
+    "image": "bilder/04-01.png",
+    "sub": "Präpositionen",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "nach"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "gegen"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "um"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "zu"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "zu"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "auf"
+        ]
+      },
+      {
+        "label": "g",
+        "answers": [
+          "über"
+        ]
+      },
+      {
+        "label": "h",
+        "answers": [
+          "für",
+          "wegen"
+        ]
+      },
+      {
+        "label": "i",
+        "answers": [
+          "über"
+        ]
+      },
+      {
+        "label": "j",
+        "answers": [
+          "vor"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "04-02",
+    "topic": "Konjunktionen/ Präpositionen",
+    "source": "Konjunktionen Kanti 21 - 26.docx",
+    "page": 2,
+    "image": "bilder/04-02.png",
+    "sub": "Präposition und Fall",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "über das Geschenk",
+          "auf das Geschenk"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "vor Dieben"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "nach seiner Grossmutter"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "auf dich"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "um deine Gesundheit"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "zu mehr Vorsicht"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "04-03",
+    "topic": "Konjunktionen/ Präpositionen",
+    "source": "Konjunktionen Kanti 21 - 26.docx",
+    "page": 3,
+    "image": "bilder/04-03.png",
+    "sub": "Konjunktionen",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "weil",
+          "da",
+          "wenn"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "aber",
+          "doch"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "obwohl",
+          "obschon"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "als"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "damit"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "während",
+          "als",
+          "solange"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "04-04",
+    "topic": "Konjunktionen/ Präpositionen",
+    "source": "Konjunktionen Kanti 21 - 26.docx",
+    "page": 4,
+    "image": "bilder/04-04.png",
+    "sub": "Präpositionen",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "über"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "an"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "um"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "nach"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "über"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "von"
+        ]
+      },
+      {
+        "label": "g",
+        "answers": [
+          "für",
+          "um"
+        ]
+      },
+      {
+        "label": "h",
+        "answers": [
+          "an"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "04-05",
+    "topic": "Konjunktionen/ Präpositionen",
+    "source": "Konjunktionen Kanti 21 - 26.docx",
+    "page": 5,
+    "image": "bilder/04-05.png",
+    "sub": "Konjunktionen",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "wenn",
+          "falls"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "Nachdem"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "doch",
+          "aber"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "denn"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "Bevor",
+          "Ehe"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "was"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "04-06",
+    "topic": "Konjunktionen/ Präpositionen",
+    "source": "Konjunktionen Kanti 21 - 26.docx",
+    "page": 6,
+    "image": "bilder/04-06.png",
+    "sub": "Präpositionen",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a · 1",
+        "answers": [
+          "seit"
+        ]
+      },
+      {
+        "label": "a · 2",
+        "answers": [
+          "dank"
+        ]
+      },
+      {
+        "label": "a · 3",
+        "answers": [
+          "ohne"
+        ]
+      },
+      {
+        "label": "b · 1",
+        "answers": [
+          "unter",
+          "hinter",
+          "neben",
+          "auf"
+        ]
+      },
+      {
+        "label": "b · 2",
+        "answers": [
+          "unter",
+          "auf",
+          "hinter",
+          "neben"
+        ]
+      },
+      {
+        "label": "b · 3",
+        "answers": [
+          "hinter",
+          "neben",
+          "unter",
+          "zwischen",
+          "in"
+        ]
+      },
+      {
+        "label": "c · 1",
+        "answers": [
+          "mit"
+        ]
+      },
+      {
+        "label": "c · 2",
+        "answers": [
+          "trotz"
+        ]
+      },
+      {
+        "label": "d · 1",
+        "answers": [
+          "auf"
+        ]
+      },
+      {
+        "label": "d · 2",
+        "answers": [
+          "gegen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "04-07",
+    "topic": "Konjunktionen/ Präpositionen",
+    "source": "Konjunktionen Kanti 21 - 26.docx",
+    "page": 7,
+    "image": "bilder/04-07.png",
+    "sub": "Konjunktionen anwenden",
+    "kind": "Sätze formulieren",
+    "fields": [
+      {
+        "label": "dass",
+        "answers": [
+          "Ich hoffe / dass es morgen schneit."
+        ],
+        "review": true
+      },
+      {
+        "label": "jedoch",
+        "answers": [
+          "Heute ist es trocken / jedoch weht ein starker Wind."
+        ],
+        "review": true
+      },
+      {
+        "label": "teils–teils",
+        "answers": [
+          "Teils schneit es / teils regnet es."
+        ],
+        "review": true
+      },
+      {
+        "label": "sowohl–als auch",
+        "answers": [
+          "Es gibt sowohl Regen als auch Schnee."
+        ],
+        "review": true
+      }
+    ]
+  },
+  {
+    "id": "04-08",
+    "topic": "Konjunktionen/ Präpositionen",
+    "source": "Konjunktionen Kanti 21 - 26.docx",
+    "page": 8,
+    "image": "bilder/04-08.png",
+    "sub": "Präpositionen",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "um"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "nach"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "zu"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "gegen"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "aus"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "um"
+        ]
+      },
+      {
+        "label": "g",
+        "answers": [
+          "zum"
+        ]
+      },
+      {
+        "label": "h",
+        "answers": [
+          "über"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "04-09",
+    "topic": "Konjunktionen/ Präpositionen",
+    "source": "Konjunktionen Kanti 21 - 26.docx",
+    "page": 9,
+    "image": "bilder/04-09.png",
+    "sub": "Konjunktionen",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "aber"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "weil"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "wenn"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "oder"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "denn"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "trotzdem"
+        ]
+      },
+      {
+        "label": "g",
+        "answers": [
+          "während"
+        ]
+      },
+      {
+        "label": "h",
+        "answers": [
+          "damit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "05-01",
+    "topic": "Morpheme",
+    "source": "Morpheme Kanti 21 - 26.docx",
+    "page": 1,
+    "image": "bilder/05-01.png",
+    "sub": "Verben mit Vormorphemen",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "auslaufen"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "ansehen"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "verirren"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "eingestehen"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "versagen"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "umsetzen",
+          "versetzen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "05-02",
+    "topic": "Morpheme",
+    "source": "Morpheme Kanti 21 - 26.docx",
+    "page": 2,
+    "image": "bilder/05-02.png",
+    "sub": "Vormorpheme zu «sehen»",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "über"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "ab"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "hin",
+          "zu"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "auf"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "ver"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "ange",
+          "be"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "05-03",
+    "topic": "Morpheme",
+    "source": "Morpheme Kanti 21 - 26.docx",
+    "page": 3,
+    "image": "bilder/05-03.png",
+    "sub": "Verben mit Vormorphemen",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "vergehen",
+          "zergehen"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "übergehen"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "entsagen"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "aufdonnern"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "erfahren"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "abhauen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "05-04",
+    "topic": "Morpheme",
+    "source": "Morpheme Kanti 21 - 26.docx",
+    "page": 4,
+    "image": "bilder/05-04.png",
+    "sub": "Vor- und Nachmorpheme",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "wider"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "tum"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "be"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "über"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "ung"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "bar",
+          "sichtlich"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "05-05",
+    "topic": "Morpheme",
+    "source": "Morpheme Kanti 21 - 26.docx",
+    "page": 5,
+    "image": "bilder/05-05.png",
+    "sub": "Wortfamilien",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "lahm · Verb",
+        "answers": [
+          "lähmen"
+        ]
+      },
+      {
+        "label": "lahm · Nomen",
+        "answers": [
+          "Lähmung"
+        ]
+      },
+      {
+        "label": "dämmrig · Verb",
+        "answers": [
+          "dämmern"
+        ]
+      },
+      {
+        "label": "dämmrig · Nomen",
+        "answers": [
+          "Dämmerung"
+        ]
+      },
+      {
+        "label": "provokant · Verb",
+        "answers": [
+          "provozieren"
+        ]
+      },
+      {
+        "label": "provokant · Nomen",
+        "answers": [
+          "Provokation"
+        ]
+      },
+      {
+        "label": "trocken · Verb",
+        "answers": [
+          "trocknen",
+          "abtrocknen"
+        ]
+      },
+      {
+        "label": "trocken · Nomen",
+        "answers": [
+          "Trockenheit",
+          "Trocknung"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "05-06",
+    "topic": "Morpheme",
+    "source": "Morpheme Kanti 21 - 26.docx",
+    "page": 6,
+    "image": "bilder/05-06.png",
+    "sub": "Wortfamilien",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "wertvoll · Verb",
+        "answers": [
+          "werten",
+          "bewerten",
+          "verwerten"
+        ]
+      },
+      {
+        "label": "wertvoll · Nomen",
+        "answers": [
+          "der Wert",
+          "die Bewertung"
+        ]
+      },
+      {
+        "label": "gefährlich · Verb",
+        "answers": [
+          "gefährden"
+        ]
+      },
+      {
+        "label": "gefährlich · Nomen",
+        "answers": [
+          "die Gefahr",
+          "die Gefährdung"
+        ]
+      },
+      {
+        "label": "reuig · Verb",
+        "answers": [
+          "reuen",
+          "bereuen"
+        ]
+      },
+      {
+        "label": "reuig · Nomen",
+        "answers": [
+          "die Reue"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "06-01",
+    "topic": "Rechtschreibung",
+    "source": "Rechtschreibung Kanti 21-26.docx",
+    "page": 1,
+    "image": "bilder/06-01.png",
+    "sub": "Gross- und Kleinschreibung",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "wert"
+        ],
+        "strict": true
+      },
+      {
+        "label": "b",
+        "answers": [
+          "abends"
+        ],
+        "strict": true
+      },
+      {
+        "label": "c",
+        "answers": [
+          "Beste"
+        ],
+        "strict": true
+      },
+      {
+        "label": "d",
+        "answers": [
+          "Ein"
+        ],
+        "strict": true
+      },
+      {
+        "label": "e",
+        "answers": [
+          "Nachmittag"
+        ],
+        "strict": true
+      },
+      {
+        "label": "f",
+        "answers": [
+          "recht"
+        ],
+        "strict": true
+      },
+      {
+        "label": "g",
+        "answers": [
+          "Radfahren"
+        ],
+        "strict": true
+      },
+      {
+        "label": "h",
+        "answers": [
+          "ernst"
+        ],
+        "strict": true
+      },
+      {
+        "label": "i",
+        "answers": [
+          "Klügere"
+        ],
+        "strict": true
+      },
+      {
+        "label": "j",
+        "answers": [
+          "hundert",
+          "Hundert"
+        ],
+        "strict": true
+      }
+    ]
+  },
+  {
+    "id": "06-02",
+    "topic": "Rechtschreibung",
+    "source": "Rechtschreibung Kanti 21-26.docx",
+    "page": 2,
+    "image": "bilder/06-02.png",
+    "sub": "Fehler erkennen",
+    "kind": "Fehler korrigieren",
+    "fields": [
+      {
+        "label": "Notiere die zehn fehlerhaften Wörter in der Reihenfolge des Texts.",
+        "answers": [
+          "gerienge, Imformationen, geschriebene, Dass, Elecktrizität, Vorallem, Bootschaften, Seiter, anderst, Funck"
+        ],
+        "review": true
+      }
+    ]
+  },
+  {
+    "id": "06-03",
+    "topic": "Rechtschreibung",
+    "source": "Rechtschreibung Kanti 21-26.docx",
+    "page": 3,
+    "image": "bilder/06-03.png",
+    "sub": "Gross- und Kleinschreibung",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "ernst"
+        ],
+        "strict": true
+      },
+      {
+        "label": "b",
+        "answers": [
+          "Eislaufen"
+        ],
+        "strict": true
+      },
+      {
+        "label": "c",
+        "answers": [
+          "Nachmittag"
+        ],
+        "strict": true
+      },
+      {
+        "label": "d",
+        "answers": [
+          "besten"
+        ],
+        "strict": true
+      },
+      {
+        "label": "e",
+        "answers": [
+          "morgens"
+        ],
+        "strict": true
+      },
+      {
+        "label": "f",
+        "answers": [
+          "Schönes"
+        ],
+        "strict": true
+      }
+    ]
+  },
+  {
+    "id": "06-04",
+    "topic": "Rechtschreibung",
+    "source": "Rechtschreibung Kanti 21-26.docx",
+    "page": 4,
+    "image": "bilder/06-04.png",
+    "sub": "Gross- und Kleinschreibung",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "abends"
+        ],
+        "strict": true
+      },
+      {
+        "label": "b",
+        "answers": [
+          "fünfzig"
+        ],
+        "strict": true
+      },
+      {
+        "label": "c",
+        "answers": [
+          "Skifahren"
+        ],
+        "strict": true
+      },
+      {
+        "label": "d",
+        "answers": [
+          "Drei"
+        ],
+        "strict": true
+      },
+      {
+        "label": "e",
+        "answers": [
+          "Mittag"
+        ],
+        "strict": true
+      },
+      {
+        "label": "f",
+        "answers": [
+          "italienischen"
+        ],
+        "strict": true
+      },
+      {
+        "label": "g",
+        "answers": [
+          "Sie"
+        ],
+        "strict": true
+      },
+      {
+        "label": "h",
+        "answers": [
+          "thailändisches"
+        ],
+        "strict": true
+      }
+    ]
+  },
+  {
+    "id": "06-05",
+    "topic": "Rechtschreibung",
+    "source": "Rechtschreibung Kanti 21-26.docx",
+    "page": 5,
+    "image": "bilder/06-05.png",
+    "sub": "Rechtschreibfehler korrigieren",
+    "kind": "Fehler korrigieren",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "gewählten"
+        ],
+        "strict": true
+      },
+      {
+        "label": "b",
+        "answers": [
+          "Wandern"
+        ],
+        "strict": true
+      },
+      {
+        "label": "c",
+        "answers": [
+          "Sonntagmorgen"
+        ],
+        "strict": true
+      },
+      {
+        "label": "d",
+        "answers": [
+          "Besonderes"
+        ],
+        "strict": true
+      },
+      {
+        "label": "e",
+        "answers": [
+          "interessant"
+        ],
+        "strict": true
+      },
+      {
+        "label": "f",
+        "answers": [
+          "das"
+        ],
+        "strict": true
+      }
+    ]
+  },
+  {
+    "id": "06-06",
+    "topic": "Rechtschreibung",
+    "source": "Rechtschreibung Kanti 21-26.docx",
+    "page": 6,
+    "image": "bilder/06-06.png",
+    "sub": "Rechtschreibfehler korrigieren",
+    "kind": "Fehler korrigieren",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "widersprachen"
+        ],
+        "strict": true
+      },
+      {
+        "label": "b",
+        "answers": [
+          "stürzten"
+        ],
+        "strict": true
+      },
+      {
+        "label": "c",
+        "answers": [
+          "spucken"
+        ],
+        "strict": true
+      },
+      {
+        "label": "d",
+        "answers": [
+          "Adresse"
+        ],
+        "strict": true
+      },
+      {
+        "label": "e",
+        "answers": [
+          "Eigentlich"
+        ],
+        "strict": true
+      },
+      {
+        "label": "f",
+        "answers": [
+          "Maschine"
+        ],
+        "strict": true
+      },
+      {
+        "label": "g",
+        "answers": [
+          "übersät"
+        ],
+        "strict": true
+      },
+      {
+        "label": "h",
+        "answers": [
+          "Verwandtschaft"
+        ],
+        "strict": true
+      }
+    ]
+  },
+  {
+    "id": "07-01",
+    "topic": "Redewendungen und Sprichwörter",
+    "source": "Redewendungen und Sprichwörter Kanti 21 - 26.docx",
+    "page": 1,
+    "image": "bilder/07-01.png",
+    "sub": "Bedeutungen zuordnen",
+    "kind": "Zuordnung",
+    "fields": [
+      {
+        "label": "sich behaupten",
+        "answers": [
+          "F"
+        ],
+        "options": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "–"
+        ]
+      },
+      {
+        "label": "nichts begreifen",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "–"
+        ]
+      },
+      {
+        "label": "aufgeregt sein",
+        "answers": [
+          "G"
+        ],
+        "options": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "–"
+        ]
+      },
+      {
+        "label": "sehr offen sein",
+        "answers": [
+          "E"
+        ],
+        "options": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "–"
+        ]
+      },
+      {
+        "label": "verwirrt sein",
+        "answers": [
+          "H"
+        ],
+        "options": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "–"
+        ]
+      },
+      {
+        "label": "verrückt sein",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "–"
+        ]
+      },
+      {
+        "label": "zurückgewiesen werden",
+        "answers": [
+          "D"
+        ],
+        "options": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "–"
+        ]
+      },
+      {
+        "label": "vollständig",
+        "answers": [
+          "C"
+        ],
+        "options": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "–"
+        ]
+      },
+      {
+        "label": "zurückstecken",
+        "answers": [
+          "I"
+        ],
+        "options": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "–"
+        ]
+      },
+      {
+        "label": "sich heimlich freuen",
+        "answers": [
+          "B"
+        ],
+        "options": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "–"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "07-02",
+    "topic": "Redewendungen und Sprichwörter",
+    "source": "Redewendungen und Sprichwörter Kanti 21 - 26.docx",
+    "page": 2,
+    "image": "bilder/07-02.png",
+    "sub": "Redewendungen ergänzen",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "Zunge"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "Fenster"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "Korb"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "Senf"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "Rosinen"
+        ]
+      },
+      {
+        "label": "h",
+        "answers": [
+          "Haube"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "07-03",
+    "topic": "Redewendungen und Sprichwörter",
+    "source": "Redewendungen und Sprichwörter Kanti 21 - 26.docx",
+    "page": 3,
+    "image": "bilder/07-03.png",
+    "sub": "Redewendungen korrigieren",
+    "kind": "Fehler korrigieren",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "Fenster"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "Säue",
+          "Schweine"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "Schraube"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "Rosinen"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "Pfeffer"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "Brei"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "07-04",
+    "topic": "Redewendungen und Sprichwörter",
+    "source": "Redewendungen und Sprichwörter Kanti 21 - 26.docx",
+    "page": 4,
+    "image": "bilder/07-04.png",
+    "sub": "Körperteile in Redewendungen",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "Augen"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "Herzen"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "Bein"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "Hals"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "Hand"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "Zunge"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "07-05",
+    "topic": "Redewendungen und Sprichwörter",
+    "source": "Redewendungen und Sprichwörter Kanti 21 - 26.docx",
+    "page": 5,
+    "image": "bilder/07-05.png",
+    "sub": "Redewendungen ergänzen",
+    "kind": "Lücken ergänzen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "Faden"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "Trab",
+          "den Beinen"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "Schilde"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "Vordermann"
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "Senf"
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "Korb"
+        ]
+      },
+      {
+        "label": "g",
+        "answers": [
+          "Beinen"
+        ]
+      },
+      {
+        "label": "h",
+        "answers": [
+          "Kopf"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "07-06",
+    "topic": "Redewendungen und Sprichwörter",
+    "source": "Redewendungen und Sprichwörter Kanti 21 - 26.docx",
+    "page": 6,
+    "image": "bilder/07-06.png",
+    "sub": "Redewendungen korrigieren",
+    "kind": "Fehler korrigieren",
+    "fields": [
+      {
+        "label": "1",
+        "answers": [
+          "mein Herz ausschütten"
+        ],
+        "review": true
+      },
+      {
+        "label": "2",
+        "answers": [
+          "auf der faulen Haut gelegen"
+        ],
+        "review": true
+      },
+      {
+        "label": "3",
+        "answers": [
+          "kein Bein ausgerissen",
+          "sich kein Bein ausgerissen"
+        ],
+        "review": true
+      },
+      {
+        "label": "4",
+        "answers": [
+          "uns in die Haare geraten"
+        ],
+        "review": true
+      },
+      {
+        "label": "5",
+        "answers": [
+          "mir auf der Nase herumtanzen"
+        ],
+        "review": true
+      },
+      {
+        "label": "6",
+        "answers": [
+          "Schmetterlinge im Bauch"
+        ],
+        "review": true
+      },
+      {
+        "label": "7",
+        "answers": [
+          "den Kopf verdrehen"
+        ],
+        "review": true
+      },
+      {
+        "label": "8",
+        "answers": [
+          "die Daumen gedrückt hast"
+        ],
+        "review": true
+      }
+    ]
+  },
+  {
+    "id": "08-01",
+    "topic": "Satzglieder",
+    "source": "Satzglieder Kanti 21 - 26.docx",
+    "page": 1,
+    "image": "bilder/08-01.png",
+    "sub": "Verbenfächer",
+    "kind": "Gruppen bestimmen",
+    "fields": [
+      {
+        "label": "Verbale Teile",
+        "answers": [
+          "werden gedenken"
+        ],
+        "review": true
+      },
+      {
+        "label": "1. Satzglied und Gruppe",
+        "answers": [
+          "In der nächsten Sonntagsmesse – Präpositionalgruppe"
+        ],
+        "review": true
+      },
+      {
+        "label": "2. Satzglied, Gruppe und Fall",
+        "answers": [
+          "wir – Nominalgruppe, Nominativ"
+        ],
+        "review": true
+      },
+      {
+        "label": "3. Satzglied, Gruppe und Fall",
+        "answers": [
+          "der vielen Opfer der Pandemie – Nominalgruppe, Genitiv"
+        ],
+        "review": true
+      }
+    ]
+  },
+  {
+    "id": "08-02",
+    "topic": "Satzglieder",
+    "source": "Satzglieder Kanti 21 - 26.docx",
+    "page": 2,
+    "image": "bilder/08-02.png",
+    "sub": "Verbenfächer",
+    "kind": "Gruppen bestimmen",
+    "fields": [
+      {
+        "label": "Verbaler Teil",
+        "answers": [
+          "gab"
+        ],
+        "review": true
+      },
+      {
+        "label": "1. Satzglied und Gruppe",
+        "answers": [
+          "Gestern – Adverbgruppe"
+        ],
+        "review": true
+      },
+      {
+        "label": "2. Satzglied, Gruppe und Fall",
+        "answers": [
+          "ich – Nominalgruppe, Nominativ"
+        ],
+        "review": true
+      },
+      {
+        "label": "3. Satzglied, Gruppe und Fall",
+        "answers": [
+          "meiner Mutter – Nominalgruppe, Dativ"
+        ],
+        "review": true
+      },
+      {
+        "label": "4. Satzglied, Gruppe und Fall",
+        "answers": [
+          "einen Blumenstrauss – Nominalgruppe, Akkusativ"
+        ],
+        "review": true
+      }
+    ]
+  },
+  {
+    "id": "08-03",
+    "topic": "Satzglieder",
+    "source": "Satzglieder Kanti 21 - 26.docx",
+    "page": 3,
+    "image": "bilder/08-03.png",
+    "sub": "Satzglieder zählen",
+    "kind": "Auswahl",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "3"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "5"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "3"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "4"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "08-04",
+    "topic": "Satzglieder",
+    "source": "Satzglieder Kanti 21 - 26.docx",
+    "page": 4,
+    "image": "bilder/08-04.png",
+    "sub": "Satzglieder zählen",
+    "kind": "Auswahl",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "3"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "3"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "4"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "3"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "08-05",
+    "topic": "Satzglieder",
+    "source": "Satzglieder Kanti 21 - 26.docx",
+    "page": 5,
+    "image": "bilder/08-05.png",
+    "sub": "Satzglieder zählen",
+    "kind": "Auswahl",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "3"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "4"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "3"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "08-06",
+    "topic": "Satzglieder",
+    "source": "Satzglieder Kanti 21 - 26.docx",
+    "page": 6,
+    "image": "bilder/08-06.png",
+    "sub": "Gruppen bestimmen",
+    "kind": "Auswahl",
+    "fields": [
+      {
+        "label": "Vor zwei Tagen",
+        "answers": [
+          "Präpositionalgruppe"
+        ],
+        "options": [
+          "Nominalgruppe im Nominativ",
+          "Nominalgruppe im Genitiv",
+          "Nominalgruppe im Dativ",
+          "Nominalgruppe im Akkusativ",
+          "Präpositionalgruppe"
+        ]
+      },
+      {
+        "label": "eine Reise",
+        "answers": [
+          "Nominalgruppe im Akkusativ"
+        ],
+        "options": [
+          "Nominalgruppe im Nominativ",
+          "Nominalgruppe im Genitiv",
+          "Nominalgruppe im Dativ",
+          "Nominalgruppe im Akkusativ",
+          "Präpositionalgruppe"
+        ]
+      },
+      {
+        "label": "unser Flieger",
+        "answers": [
+          "Nominalgruppe im Nominativ"
+        ],
+        "options": [
+          "Nominalgruppe im Nominativ",
+          "Nominalgruppe im Genitiv",
+          "Nominalgruppe im Dativ",
+          "Nominalgruppe im Akkusativ",
+          "Präpositionalgruppe"
+        ]
+      },
+      {
+        "label": "nach 12 Stunden Flug",
+        "answers": [
+          "Präpositionalgruppe"
+        ],
+        "options": [
+          "Nominalgruppe im Nominativ",
+          "Nominalgruppe im Genitiv",
+          "Nominalgruppe im Dativ",
+          "Nominalgruppe im Akkusativ",
+          "Präpositionalgruppe"
+        ]
+      },
+      {
+        "label": "in Los Angeles",
+        "answers": [
+          "Präpositionalgruppe"
+        ],
+        "options": [
+          "Nominalgruppe im Nominativ",
+          "Nominalgruppe im Genitiv",
+          "Nominalgruppe im Dativ",
+          "Nominalgruppe im Akkusativ",
+          "Präpositionalgruppe"
+        ]
+      },
+      {
+        "label": "den erstaunten Touristen",
+        "answers": [
+          "Nominalgruppe im Dativ"
+        ],
+        "options": [
+          "Nominalgruppe im Nominativ",
+          "Nominalgruppe im Genitiv",
+          "Nominalgruppe im Dativ",
+          "Nominalgruppe im Akkusativ",
+          "Präpositionalgruppe"
+        ]
+      },
+      {
+        "label": "die Zeitverschiebung von neun Stunden",
+        "answers": [
+          "Nominalgruppe im Akkusativ"
+        ],
+        "options": [
+          "Nominalgruppe im Nominativ",
+          "Nominalgruppe im Genitiv",
+          "Nominalgruppe im Dativ",
+          "Nominalgruppe im Akkusativ",
+          "Präpositionalgruppe"
+        ]
+      },
+      {
+        "label": "wir",
+        "answers": [
+          "Nominalgruppe im Nominativ"
+        ],
+        "options": [
+          "Nominalgruppe im Nominativ",
+          "Nominalgruppe im Genitiv",
+          "Nominalgruppe im Dativ",
+          "Nominalgruppe im Akkusativ",
+          "Präpositionalgruppe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "09-01",
+    "topic": "Verben ",
+    "source": "Verben Kanti 21 - 26.docx",
+    "page": 1,
+    "image": "bilder/09-01.png",
+    "sub": "Verbtabelle",
+    "kind": "Verbformen bilden",
+    "fields": [
+      {
+        "label": "1 · merkte · Infinitiv",
+        "answers": [
+          "merken"
+        ]
+      },
+      {
+        "label": "1 · merkte · Präsens",
+        "answers": [
+          "merkst"
+        ]
+      },
+      {
+        "label": "1 · merkte · Perfekt",
+        "answers": [
+          "habe gemerkt"
+        ]
+      },
+      {
+        "label": "2 · geben · Präsens",
+        "answers": [
+          "gibst"
+        ]
+      },
+      {
+        "label": "2 · geben · Präteritum",
+        "answers": [
+          "gab"
+        ]
+      },
+      {
+        "label": "2 · geben · Perfekt",
+        "answers": [
+          "habe gegeben"
+        ]
+      },
+      {
+        "label": "3 · habe gehalten · Infinitiv",
+        "answers": [
+          "halten"
+        ]
+      },
+      {
+        "label": "3 · habe gehalten · Präsens",
+        "answers": [
+          "hältst"
+        ]
+      },
+      {
+        "label": "3 · habe gehalten · Präteritum",
+        "answers": [
+          "hielt"
+        ]
+      },
+      {
+        "label": "4 · laufen · Präsens",
+        "answers": [
+          "läufst"
+        ]
+      },
+      {
+        "label": "4 · laufen · Präteritum",
+        "answers": [
+          "lief"
+        ]
+      },
+      {
+        "label": "4 · laufen · Perfekt",
+        "answers": [
+          "bin gelaufen"
+        ]
+      },
+      {
+        "label": "5 · verlieren · Präsens",
+        "answers": [
+          "verlierst"
+        ]
+      },
+      {
+        "label": "5 · verlieren · Präteritum",
+        "answers": [
+          "verlor"
+        ]
+      },
+      {
+        "label": "5 · verlieren · Perfekt",
+        "answers": [
+          "habe verloren"
+        ]
+      },
+      {
+        "label": "6 · wurde · Infinitiv",
+        "answers": [
+          "werden"
+        ]
+      },
+      {
+        "label": "6 · wurde · Präsens",
+        "answers": [
+          "wirst"
+        ]
+      },
+      {
+        "label": "6 · wurde · Perfekt",
+        "answers": [
+          "bin geworden"
+        ]
+      },
+      {
+        "label": "7 · habe gezogen · Infinitiv",
+        "answers": [
+          "ziehen"
+        ]
+      },
+      {
+        "label": "7 · habe gezogen · Präsens",
+        "answers": [
+          "ziehst"
+        ]
+      },
+      {
+        "label": "7 · habe gezogen · Präteritum",
+        "answers": [
+          "zog"
+        ]
+      },
+      {
+        "label": "8 · messen · Präsens",
+        "answers": [
+          "misst"
+        ]
+      },
+      {
+        "label": "8 · messen · Präteritum",
+        "answers": [
+          "mass"
+        ]
+      },
+      {
+        "label": "8 · messen · Perfekt",
+        "answers": [
+          "habe gemessen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "09-02",
+    "topic": "Verben ",
+    "source": "Verben Kanti 21 - 26.docx",
+    "page": 2,
+    "image": "bilder/09-02.png",
+    "sub": "Zeitform erkennen und umformen",
+    "kind": "Verbformen bilden",
+    "fields": [
+      {
+        "label": "a · Zeitform erkennen",
+        "answers": [
+          "Perfekt"
+        ]
+      },
+      {
+        "label": "a · Satz umformen",
+        "answers": [
+          "Er hielt immer wieder den Verkehr auf."
+        ]
+      },
+      {
+        "label": "b · Zeitform erkennen",
+        "answers": [
+          "Plusquamperfekt"
+        ]
+      },
+      {
+        "label": "b · Satz umformen",
+        "answers": [
+          "Die Arbeiter werden nach der Arbeit nach Hause gehen."
+        ]
+      },
+      {
+        "label": "c · Zeitform erkennen",
+        "answers": [
+          "Präsens"
+        ]
+      },
+      {
+        "label": "c · Satz umformen",
+        "answers": [
+          "Sie vermied es, ihn anzuschauen."
+        ]
+      },
+      {
+        "label": "d · Zeitform erkennen",
+        "answers": [
+          "Präsens"
+        ]
+      },
+      {
+        "label": "d · Satz umformen",
+        "answers": [
+          "Der Zaubertrick war uns jedes Mal misslungen."
+        ]
+      },
+      {
+        "label": "e · Zeitform erkennen",
+        "answers": [
+          "Futur I"
+        ]
+      },
+      {
+        "label": "e · Satz umformen",
+        "answers": [
+          "Wir haben immer an sie gedacht."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "09-03",
+    "topic": "Verben ",
+    "source": "Verben Kanti 21 - 26.docx",
+    "page": 3,
+    "image": "bilder/09-03.png",
+    "sub": "Verbformen nach Person",
+    "kind": "Verbformen bilden",
+    "fields": [
+      {
+        "label": "gleiten",
+        "answers": [
+          "warst geglitten"
+        ]
+      },
+      {
+        "label": "genesen",
+        "answers": [
+          "genasen"
+        ]
+      },
+      {
+        "label": "kneifen",
+        "answers": [
+          "hatte gekniffen"
+        ]
+      },
+      {
+        "label": "werfen",
+        "answers": [
+          "wirfst"
+        ]
+      },
+      {
+        "label": "werben",
+        "answers": [
+          "hat geworben"
+        ]
+      },
+      {
+        "label": "rufen",
+        "answers": [
+          "riefen"
+        ]
+      },
+      {
+        "label": "bitten",
+        "answers": [
+          "haben gebeten"
+        ]
+      },
+      {
+        "label": "halten",
+        "answers": [
+          "hältst"
+        ]
+      },
+      {
+        "label": "sinken",
+        "answers": [
+          "sank"
+        ]
+      },
+      {
+        "label": "geschehen",
+        "answers": [
+          "geschieht"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "09-04",
+    "topic": "Verben ",
+    "source": "Verben Kanti 21 - 26.docx",
+    "page": 4,
+    "image": "bilder/09-04.png",
+    "sub": "Nächste Zeitform",
+    "kind": "Sätze umformen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "Sie war liegen geblieben."
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "Du befiehlst ihnen, in die Schule zu gehen."
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "Das Feuer ist erloschen."
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "Sie wird ihre Mutter um mehr Taschengeld bitten."
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "Wir hielten immer zu ihm."
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "Was hat der Schulleiter wohl von mir gedacht?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "09-05",
+    "topic": "Verben ",
+    "source": "Verben Kanti 21 - 26.docx",
+    "page": 5,
+    "image": "bilder/09-05.png",
+    "sub": "Vorgegebene Zeitform",
+    "kind": "Sätze umformen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "Wir verstanden ihre Worte nicht."
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "Alle haben gerne seine Sprache sprechen wollen."
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "Einige Wörter werden oft verwechselt werden."
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "Ihr erhaltet das Paket zu spät."
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "Du warst auf die andere Strassenseite gehinkt."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "09-06",
+    "topic": "Verben ",
+    "source": "Verben Kanti 21 - 26.docx",
+    "page": 6,
+    "image": "bilder/09-06.png",
+    "sub": "Teilsätze bilden",
+    "kind": "Sätze umformen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "Obwohl er schlecht rechnen konnte, wurde er ein berühmter Mathematikprofessor."
+        ],
+        "review": true
+      },
+      {
+        "label": "b",
+        "answers": [
+          "Nachdem er gegessen hatte, schlief er während fünf Stunden."
+        ],
+        "review": true
+      },
+      {
+        "label": "c",
+        "answers": [
+          "Weil er hart trainiert hatte, gewann er schliesslich die Goldmedaille."
+        ],
+        "review": true
+      },
+      {
+        "label": "d",
+        "answers": [
+          "Dass Peter zuverlässig war, überraschte seinen neuen Chef."
+        ],
+        "review": true
+      }
+    ]
+  },
+  {
+    "id": "09-07",
+    "topic": "Verben ",
+    "source": "Verben Kanti 21 - 26.docx",
+    "page": 7,
+    "image": "bilder/09-07.png",
+    "sub": "Verbale Wortketten",
+    "kind": "Sätze umformen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "Die Mädchen sind im Bodensee geschwommen."
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "Mein Bruder muss die Wäsche waschen."
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "Du wirst nach London reisen."
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "Wir hatten die Arbeiten zu Ende geführt."
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "Ich brach mir beim Skifahren das Bein.",
+          "Beim Skifahren brach ich mir das Bein."
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "Ihr seid schon einmal in Australien gewesen."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "09-08",
+    "topic": "Verben ",
+    "source": "Verben Kanti 21 - 26.docx",
+    "page": 8,
+    "image": "bilder/09-08.png",
+    "sub": "Verbtabelle",
+    "kind": "Verbformen bilden",
+    "fields": [
+      {
+        "label": "schreiben · Präsens",
+        "answers": [
+          "du schreibst"
+        ]
+      },
+      {
+        "label": "schreiben · Präteritum",
+        "answers": [
+          "ich schrieb"
+        ]
+      },
+      {
+        "label": "schreiben · Imperativ",
+        "answers": [
+          "Schreib!",
+          "Schreibe!"
+        ]
+      },
+      {
+        "label": "tragen · Präsens",
+        "answers": [
+          "du trägst"
+        ]
+      },
+      {
+        "label": "tragen · Präteritum",
+        "answers": [
+          "ich trug"
+        ]
+      },
+      {
+        "label": "tragen · Imperativ",
+        "answers": [
+          "Trag!",
+          "Trage!"
+        ]
+      },
+      {
+        "label": "wissen · Präsens",
+        "answers": [
+          "du weisst"
+        ]
+      },
+      {
+        "label": "wissen · Präteritum",
+        "answers": [
+          "ich wusste"
+        ]
+      },
+      {
+        "label": "wissen · Imperativ",
+        "answers": [
+          "Wisse!"
+        ]
+      },
+      {
+        "label": "sparen · Präsens",
+        "answers": [
+          "du sparst"
+        ]
+      },
+      {
+        "label": "sparen · Präteritum",
+        "answers": [
+          "ich sparte"
+        ]
+      },
+      {
+        "label": "sparen · Imperativ",
+        "answers": [
+          "Spar!",
+          "Spare!"
+        ]
+      },
+      {
+        "label": "frieren · Präsens",
+        "answers": [
+          "du frierst"
+        ]
+      },
+      {
+        "label": "frieren · Präteritum",
+        "answers": [
+          "ich fror"
+        ]
+      },
+      {
+        "label": "frieren · Imperativ",
+        "answers": [
+          "Frier!",
+          "Friere!"
+        ]
+      },
+      {
+        "label": "schwimmen · Präsens",
+        "answers": [
+          "du schwimmst"
+        ]
+      },
+      {
+        "label": "schwimmen · Präteritum",
+        "answers": [
+          "ich schwamm"
+        ]
+      },
+      {
+        "label": "schwimmen · Imperativ",
+        "answers": [
+          "Schwimm!",
+          "Schwimme!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "09-09",
+    "topic": "Verben ",
+    "source": "Verben Kanti 21 - 26.docx",
+    "page": 9,
+    "image": "bilder/09-09.png",
+    "sub": "Nächste Zeitform",
+    "kind": "Sätze umformen",
+    "fields": [
+      {
+        "label": "a",
+        "answers": [
+          "Die Buchhändlerin hat dem Kunden ein Buch empfohlen."
+        ]
+      },
+      {
+        "label": "b",
+        "answers": [
+          "Die Auswahl überzeugte ihn nicht."
+        ]
+      },
+      {
+        "label": "c",
+        "answers": [
+          "John hatte das Spiel mit grossem Genuss geschaut."
+        ]
+      },
+      {
+        "label": "d",
+        "answers": [
+          "Die Skifahrerinnen werden sich für das Rennen bereitmachen."
+        ]
+      },
+      {
+        "label": "e",
+        "answers": [
+          "Endlich erhält sie den Brief."
+        ]
+      },
+      {
+        "label": "f",
+        "answers": [
+          "Die Wanderung hatte wie geplant stattgefunden."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "09-10",
+    "topic": "Verben ",
+    "source": "Verben Kanti 21 - 26.docx",
+    "page": 10,
+    "image": "bilder/09-10.png",
+    "sub": "Zeitform erkennen und umformen",
+    "kind": "Verbformen bilden",
+    "fields": [
+      {
+        "label": "a · Zeitform erkennen",
+        "answers": [
+          "Perfekt"
+        ]
+      },
+      {
+        "label": "a · Satz umformen",
+        "answers": [
+          "Er hielt immer wieder den Verkehr auf."
+        ]
+      },
+      {
+        "label": "b · Zeitform erkennen",
+        "answers": [
+          "Plusquamperfekt"
+        ]
+      },
+      {
+        "label": "b · Satz umformen",
+        "answers": [
+          "Die Arbeiter werden nach der Arbeit nach Hause gehen."
+        ]
+      },
+      {
+        "label": "c · Zeitform erkennen",
+        "answers": [
+          "Präsens"
+        ]
+      },
+      {
+        "label": "c · Satz umformen",
+        "answers": [
+          "Sie vermied es, ihn anzuschauen."
+        ]
+      },
+      {
+        "label": "d · Zeitform erkennen",
+        "answers": [
+          "Präsens"
+        ]
+      },
+      {
+        "label": "d · Satz umformen",
+        "answers": [
+          "Der Zaubertrick war uns jedes Mal misslungen."
+        ]
+      },
+      {
+        "label": "e · Zeitform erkennen",
+        "answers": [
+          "Futur I"
+        ]
+      },
+      {
+        "label": "e · Satz umformen",
+        "answers": [
+          "Wir haben immer an sie gedacht."
+        ]
+      }
+    ],
+    "instruction": "Diese Aufgabe kommt im Dossier zweimal vor."
+  },
+  {
+    "id": "10-01",
+    "topic": "Wortarten",
+    "source": "Wortarten Kanti 21 - 26.docx",
+    "page": 1,
+    "image": "bilder/10-01.png",
+    "sub": "Nomen, Adjektive und Verben",
+    "kind": "Auswahl",
+    "fields": [
+      {
+        "label": "sprache",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "ist",
+        "answers": [
+          "31"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "wie",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "alles",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "was",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "lebt",
+        "answers": [
+          "31"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "ständigen",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "veränderungen",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "unterworfen",
+        "answers": [
+          "33"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "so",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "hatte",
+        "answers": [
+          "31"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "die",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "deutsche",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "sprache",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "in",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "den",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "letzten",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "jahren",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "einen",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "starken",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "zuwachs",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "an",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "anglizismen",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "aus",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "den",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "usa",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "zu",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "verzeichnen",
+        "answers": [
+          "3"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      }
+    ],
+    "instruction": "Wähle die Nummer gemäss Legende im Original. Für alle anderen Wörter wähle «–»."
+  },
+  {
+    "id": "10-02",
+    "topic": "Wortarten",
+    "source": "Wortarten Kanti 21 - 26.docx",
+    "page": 2,
+    "image": "bilder/10-02.png",
+    "sub": "Nomen, Adjektive und Verben",
+    "kind": "Auswahl",
+    "fields": [
+      {
+        "label": "wer",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "tiktok",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "öffnet",
+        "answers": [
+          "31"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "gerät",
+        "answers": [
+          "31"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "in",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "einen",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "sog",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "aus",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "tanzeinlagen",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "und",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "albernen",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "scherzen",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "oft",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "sind",
+        "answers": [
+          "31"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "die",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "darbietungen",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "lustig",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "ab",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "und",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "zu",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "skurril",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "manchmal",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "ernst",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "aber",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "immer",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "unterhaltend",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      }
+    ],
+    "instruction": "Wähle die Nummer gemäss Legende im Original. Für alle anderen Wörter wähle «–»."
+  },
+  {
+    "id": "10-03",
+    "topic": "Wortarten",
+    "source": "Wortarten Kanti 21 - 26.docx",
+    "page": 3,
+    "image": "bilder/10-03.png",
+    "sub": "Nomen, Adjektive und Verben",
+    "kind": "Auswahl",
+    "fields": [
+      {
+        "label": "dein",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "ständiges",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "gejammer",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "macht",
+        "answers": [
+          "31"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "die",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "vertrackte",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "auch",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "nicht",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "besser",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "hast",
+        "answers": [
+          "31"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "du",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "daran",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "schon",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "gedacht",
+        "answers": [
+          "33"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "denk",
+        "answers": [
+          "31"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "nach",
+        "answers": [
+          "32"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "und",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "lass",
+        "answers": [
+          "31"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "dir",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "mögliche",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "auswege",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "durch",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "den",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "kopf",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "gehen",
+        "answers": [
+          "3"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "dann",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "findest",
+        "answers": [
+          "31"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "du",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "sicher",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "schnell",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "eine",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "zweckmässige",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "lösung",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      }
+    ],
+    "instruction": "Wähle die Nummer gemäss Legende im Original. Für alle anderen Wörter wähle «–»."
+  },
+  {
+    "id": "10-04",
+    "topic": "Wortarten",
+    "source": "Wortarten Kanti 21 - 26.docx",
+    "page": 4,
+    "image": "bilder/10-04.png",
+    "sub": "Nomen, Adjektive und Verben",
+    "kind": "Auswahl",
+    "fields": [
+      {
+        "label": "zu",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "seinem",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "nächsten",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "geburtstag",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "wünscht",
+        "answers": [
+          "31"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "sich",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "anton",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "nichts",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "sehnlicher",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "als",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "einmal",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "im",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "audi",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "den",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "sein",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "älterer",
+        "answers": [
+          "2"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "cousin",
+        "answers": [
+          "1"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "kürzlich",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "erworben",
+        "answers": [
+          "33"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "hat",
+        "answers": [
+          "31"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "mitfahren",
+        "answers": [
+          "3"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "zu",
+        "answers": [
+          "–"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      {
+        "label": "dürfen",
+        "answers": [
+          "3"
+        ],
+        "options": [
+          "–",
+          "1",
+          "2",
+          "3",
+          "31",
+          "32",
+          "33"
+        ]
+      }
+    ],
+    "instruction": "Wähle die Nummer gemäss Legende im Original. Für alle anderen Wörter wähle «–»."
+  }
+]
